@@ -1,1 +1,5 @@
-Welcome to the Retrofit2RxjavaDemo wiki!
+本页面是Retorift2Rxjava的wiki
+
+希望有人可以在使用本Demo后发有时间来帮助，愿意做contributor的联系我ysmintor@gmail.com
+
+若后期有时间会进wiki进行补充。
